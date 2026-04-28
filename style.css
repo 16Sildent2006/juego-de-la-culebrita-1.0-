@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #1b1b1b;
+}
+body, .play-board{
+    touch-action: none; /* Bloquea gestos nativos del navegador dentro del juego */
+    user-select: none;  /* Evita que se resalte texto al tocar mucho la pantalla */
+}
+p{
+    font-family: 'Courier New', Courier, monospace;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+}
+.mago_utena{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+    z-index: -1;
+}
+.wrapper{
+    width:  65vmin;
+    height: 70vmin;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px; 
+    overflow: hidden;
+    background-color: #292929;
+    cursor: pointer;
+}
+.game-details{
+    color: aliceblue;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 20px 27px;
+    display: flex;
+    justify-content: space-between;
+}
+.play-board{
+    width: 100%;
+    height: 100%;
+    background: #545457;
+    display: grid;
+    grid-template: repeat(30, 1fr) / repeat(30, 1fr);
+}
+.play-board .food{
+    background-color: rgb(255, 0, 0);
+}
+.play-board .head{
+    background-color: rgb(48, 59, 48);
+}
